@@ -1,7 +1,7 @@
 from google import genai
 from google.genai.types import Tool, GenerateContentConfig
 
-client = genai.Client(api_key="AIzaSyACJV891Z8OIPeFTCQDFvSAvGo3C5yvs3k")
+client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
 model_id = "gemini-2.5-flash-lite"
 
 tools = [
